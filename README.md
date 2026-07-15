@@ -1,41 +1,61 @@
-# Website
+# Frontend Vinova Handbook
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+Tài liệu học tập Frontend cho team Vinova — blog posts về React, Material UI, JSX patterns, và business logic.
 
-### Installation
+Trang live: [frontend-vinova.vercel.app](https://frontend-vinova.vercel.app/)
 
-```
-$ yarn
-```
+## Yêu cầu
 
-### Local Development
+- Node.js >= 16.14
+- Yarn (khuyến nghị — dùng `yarn.lock`)
 
-```
-$ yarn start
-```
+## Cài đặt
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
+```bash
+yarn install
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Chạy local
 
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
+```bash
+yarn start
 ```
 
-Not using SSH:
+Mở trình duyệt tại [http://localhost:3000](http://localhost:3000). Thay đổi trong `docs/` hoặc `blog/` sẽ tự reload.
 
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
+## Build
+
+```bash
+yarn build
 ```
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Output nằm trong thư mục `build/`.
+
+## Cấu trúc thư mục
+
+| Thư mục | Mô tả |
+|---------|-------|
+| `docs/` | Tài liệu chính (sidebar tự động) |
+| `blog/` | Bài viết blog (Material UI, JSX patterns, ...) |
+| `src/` | React components, CSS, homepage |
+| `static/` | Hình ảnh, favicon, assets tĩnh |
+
+## Thêm bài blog mới
+
+Tạo thư mục `blog/YYYY-MM-DD-ten-bai/` với file `index.md` và frontmatter:
+
+```md
+---
+title: Tiêu đề bài viết
+slug: ten-bai-viet
+authors: ten-author
+tags: [react, mui]
+---
+```
+
+## Kiểm tra
+
+```bash
+yarn typecheck   # TypeScript check
+yarn build       # Build + validate links
+```

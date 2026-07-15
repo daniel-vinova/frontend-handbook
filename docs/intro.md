@@ -2,46 +2,39 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# Frontend Vinova Handbook
 
-Let's discover **Docusaurus in less than 5 minutes**.
+Chào mừng bạn đến với **Frontend Vinova** — tài liệu học tập dành cho team phát triển frontend tại Vinova.
 
-## Getting Started
+## Nội dung chính
 
-Get started by **creating a new site**.
+Trang này tổng hợp các bài viết và hướng dẫn thực tế về React và ecosystem frontend:
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+- **[Material UI Library](/blog/how-to-use-material-ui-library)** — Cách dùng component library MUI, customize Button, theme, và layout
+- **[Business Logic in React](/blog/business-logic-in-react-application)** — Tổ chức business logic trong ứng dụng React
+- **[JSX Patterns](/blog/jsx-patterns)** — Các pattern JSX thường gặp
 
-### What you'll need
+## Bắt đầu nhanh
 
-- [Node.js](https://nodejs.org/en/download/) version 16.14 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+### Đọc tài liệu
 
-## Generate a new site
+Duyệt các bài viết tại mục **Blog** trên thanh menu, hoặc click vào link ở trên.
 
-Generate a new Docusaurus site using the **classic template**.
-
-The classic template will automatically be added to your project after you run the command:
-
-```bash
-npm init docusaurus@latest my-website classic
-```
-
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-
-The command also installs all necessary dependencies you need to run Docusaurus.
-
-## Start your site
-
-Run the development server:
+### Chạy site local (cho dev)
 
 ```bash
-cd my-website
-npm run start
+yarn install
+yarn start
 ```
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
+Site sẽ chạy tại [http://localhost:3000](http://localhost:3000).
 
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
+### Thêm nội dung mới
 
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+- **Blog post**: tạo thư mục mới trong `blog/` với format `YYYY-MM-DD-ten-bai/index.md`
+- **Doc page**: thêm file `.md` vào `docs/` — sidebar tự động cập nhật
+
+## Liên kết hữu ích
+
+- [GitHub Repository](https://github.com/daniel-vinova/frontend-handbook)
+- [Site live](https://frontend-vinova.vercel.app/)
