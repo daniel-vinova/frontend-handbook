@@ -18,7 +18,12 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            Bắt đầu đọc
+          </Link>
+          <Link
+            className="button button--outline button--secondary button--lg"
+            to="/blog">
+            Xem Blog
           </Link>
         </div>
       </div>
@@ -30,8 +35,8 @@ export default function Home(): JSX.Element {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title={siteConfig.title}
+      description="Tài liệu học tập Frontend cho team Vinova — React, Material UI, JSX patterns">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

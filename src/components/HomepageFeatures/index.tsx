@@ -1,5 +1,6 @@
 import React from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
 type FeatureItem = {
@@ -10,32 +11,35 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
-    description: (
-      <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
-      </>
-    ),
-  },
-  {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
-    description: (
-      <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
-      </>
-    ),
-  },
-  {
-    title: 'Powered by React',
+    title: 'Material UI',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Hướng dẫn sử dụng thư viện component MUI — Button, theme, layout và
+        customization.{' '}
+        <Link to="/blog/how-to-use-material-ui-library">Đọc ngay →</Link>
+      </>
+    ),
+  },
+  {
+    title: 'React Patterns',
+    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    description: (
+      <>
+        Cách tổ chức business logic và các JSX patterns thường gặp trong dự án
+        React.{' '}
+        <Link to="/blog/jsx-patterns">Xem patterns →</Link>
+      </>
+    ),
+  },
+  {
+    title: 'Dễ mở rộng',
+    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    description: (
+      <>
+        Thêm bài blog mới trong thư mục <code>blog/</code> — site tự động build
+        và deploy. Xem hướng dẫn trong{' '}
+        <Link to="/docs/intro">Getting Started</Link>.
       </>
     ),
   },
